@@ -27,7 +27,7 @@ export function MammothSection({ mammoth }: MammothSectionProps) {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* Image on the left */}
-          <div className="relative w-full overflow-hidden rounded-xl border-2 border-black">
+          <div className="relative w-full overflow-hidden">
             <Image
               src={urlFor(mammoth.image).width(800).url()}
               alt={mammoth.title}

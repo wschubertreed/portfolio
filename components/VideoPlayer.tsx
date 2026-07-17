@@ -15,7 +15,7 @@ export function VideoPlayer({ url, videoFileUrl, platform, thumbnail }: VideoPla
   // If we have a native video file, use HTML5 video element
   if (videoFileUrl) {
     return (
-      <div className="relative aspect-video w-full overflow-hidden rounded-xl border-2 border-black bg-black">
+      <div className="relative aspect-video w-full overflow-hidden rounded-xl bg-black">
         <video
           className="h-full w-full"
           controls
@@ -31,7 +31,7 @@ export function VideoPlayer({ url, videoFileUrl, platform, thumbnail }: VideoPla
 
   // Otherwise, use ReactPlayer for external URLs
   return (
-    <div className="relative aspect-video w-full overflow-hidden rounded-xl border-2 border-black bg-black">
+    <div className="relative aspect-video w-full overflow-hidden rounded-xl bg-black">
       <ReactPlayer
         url={url}
         width="100%"

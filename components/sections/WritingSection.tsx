@@ -37,7 +37,7 @@ export function WritingSection({ writing }: WritingSectionProps) {
             >
               {/* Image on the left */}
               {item.coverImage && (
-                <div className="relative w-full overflow-hidden rounded-xl border-2 border-black">
+                <div className="relative w-full overflow-hidden">
                   <Image
                     src={urlFor(item.coverImage).width(800).url()}
                     alt={item.title}

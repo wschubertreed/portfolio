@@ -21,7 +21,7 @@ interface FooterProps {
 
 export function Footer({ email, socialLinks }: FooterProps) {
   return (
-    <footer id="contact" className="py-16 bg-primary border-t-2 border-black">
+    <footer id="contact" className="py-16 bg-primary">
       <div className="container mx-auto px-6">
         <div className="max-w-xl mx-auto">
           <h2 className="text-4xl font-extrabold text-black mb-8 text-center">

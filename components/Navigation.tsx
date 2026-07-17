@@ -24,7 +24,7 @@ export function Navigation() {
   }
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-primary border-b-2 border-black">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-primary">
       <div className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
           <h1 className="text-2xl font-extrabold tracking-tight text-black">

@@ -58,7 +58,7 @@ export function ContactForm() {
           required
           value={formData.name}
           onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-          className="w-full px-4 py-3 bg-white border-2 border-black rounded-xl text-black focus:outline-none focus:ring-2 focus:ring-black"
+          className="w-full px-4 py-3 bg-white rounded-xl text-black focus:outline-none focus:ring-2 focus:ring-black"
           placeholder="Your name"
           disabled={status === 'loading'}
         />
@@ -74,7 +74,7 @@ export function ContactForm() {
           required
           value={formData.email}
           onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-          className="w-full px-4 py-3 bg-white border-2 border-black rounded-xl text-black focus:outline-none focus:ring-2 focus:ring-black"
+          className="w-full px-4 py-3 bg-white rounded-xl text-black focus:outline-none focus:ring-2 focus:ring-black"
           placeholder="your@email.com"
           disabled={status === 'loading'}
         />
@@ -90,7 +90,7 @@ export function ContactForm() {
           rows={5}
           value={formData.message}
           onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-          className="w-full px-4 py-3 bg-white border-2 border-black rounded-xl text-black focus:outline-none focus:ring-2 focus:ring-black resize-none"
+          className="w-full px-4 py-3 bg-white rounded-xl text-black focus:outline-none focus:ring-2 focus:ring-black resize-none"
           placeholder="Tell me about your project..."
           disabled={status === 'loading'}
         />
