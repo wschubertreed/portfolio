@@ -67,3 +67,9 @@ export const mammothQuery = groq`
     description
   }
 `
+
+export const writingQuery = groq`
+  *[_type == "writing"] | order(order asc, publishDate desc) {
+    _id, title, externalUrl, publication, excerpt, coverImage, publishDate, order
+  }
+`

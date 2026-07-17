@@ -7,6 +7,7 @@ import { useState } from 'react'
 const navItems = [
   { label: 'Music', href: '#music' },
   { label: 'Video', href: '#video' },
+  { label: 'Writing', href: '#writing' },
   { label: 'Mammoth', href: '#mammoth' },
   { label: 'Contact', href: '#contact' },
 ]
